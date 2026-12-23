@@ -1,0 +1,62 @@
+{
+  "cv_comparison": [
+    {
+      "model": "linear regression (all features)",
+      "rmse": 54.564,
+      "rmse_std": 3.888,
+      "mae": 44.318,
+      "r2": 0.491
+    },
+    {
+      "model": "ridge",
+      "rmse": 54.668,
+      "rmse_std": 3.794,
+      "mae": 44.459,
+      "r2": 0.489
+    },
+    {
+      "model": "lasso",
+      "rmse": 54.678,
+      "rmse_std": 3.745,
+      "mae": 44.503,
+      "r2": 0.489
+    },
+    {
+      "model": "random forest",
+      "rmse": 56.915,
+      "rmse_std": 3.909,
+      "mae": 46.253,
+      "r2": 0.446
+    },
+    {
+      "model": "gradient boosting",
+      "rmse": 58.436,
+      "rmse_std": 3.973,
+      "mae": 46.671,
+      "r2": 0.415
+    },
+    {
+      "model": "baseline: BMI only (2024 version)",
+      "rmse": 62.471,
+      "rmse_std": 3.242,
+      "mae": 51.947,
+      "r2": 0.334
+    }
+  ],
+  "chosen_model": "linear regression (all features)",
+  "test_rmse": 58.17,
+  "interval_90_halfwidth": 93.9,
+  "interval_90_test_coverage": 0.888,
+  "permutation_importance": {
+    "s5": 0.259,
+    "bp": 0.162,
+    "s1": 0.144,
+    "bmi": 0.092,
+    "s4": 0.058,
+    "sex": 0.053,
+    "s2": 0.036,
+    "s3": 0.008,
+    "s6": 0.004,
+    "age": -0.001
+  }
+}
